@@ -12,7 +12,7 @@ on:
 # JOBS: trabajos que se ejecutan cuando ocurre el evento
 jobs:
   build:                        # identificador interno del job
-    name: Build y pruebas (${{ matrix.os }})   # nombre visible del job
+    name: Pruebas de la calculadora - Mario Guaquiante (${{ matrix.os }})   # nombre visible del job
     # RUNNER: máquina virtual que ejecuta el job (una por cada SO de la matriz)
     runs-on: ${{ matrix.os }}
     strategy:
